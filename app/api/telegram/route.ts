@@ -1,5 +1,6 @@
 import { NextRequest } from "next/server";
-import { FAQS } from "@/data/faqs";
+import { FAQS } from "../../../data/faqs";
+
 
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN!;
 const SECRET = process.env.TELEGRAM_WEBHOOK_SECRET_TOKEN!;
